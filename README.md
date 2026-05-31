@@ -52,13 +52,13 @@ https://huggingface.co/spaces/MSK34/Fashion-MNIST-CNN-Classification
 ## Project Structure
 
 ```text
-├── README.md
-├── requirements.txt
-├── .streamlit/
-│   └── config.toml
-└── src/
-    ├── streamlit_app.py
-    └── fashion_mnist_cnn.h5
+README.md
+requirements.txt
+
+src/
+├── app.py
+├── Fashion MNIST Image Classification.ipynb
+└── fashion_mnist_cnn.h5
 ```
 
 ## Conclusion
